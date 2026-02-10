@@ -1,0 +1,10 @@
+dynamic_wallpaper/
+├── main.py
+├── wallpaper_engine.py
+├── config_manager.py
+├── gui.py
+├── tray_icon.py
+├── requirements.txt
+├── setup.py
+├── icon.ico (generated)
+└── README.md
